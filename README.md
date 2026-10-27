@@ -188,36 +188,6 @@ Postman is also used for API testing and manual verification.
 - **Backend:** Render
 - **Database:** Supabase PostgreSQL
 
----
-
-## Project Structure
-
-```text
-movie-journal/
-├── frontend/
-│   └── src/
-│       ├── components/
-│       ├── App.jsx
-│       └── App.css
-│
-├── src/
-│   ├── controllers/
-│   ├── routes/
-│   ├── services/
-│   ├── lib/
-│   └── start.js
-│
-├── prisma/
-│   ├── schema.prisma
-│   └── migrations/
-│
-├── tests/
-├── postman/
-└── README.md
-```
-
----
-
 ## Development Status
 
 **Status: Deployed MVP under active development**
