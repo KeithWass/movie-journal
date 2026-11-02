@@ -7,6 +7,10 @@ function Login({ setToken, setUsername, onClose, onSignup }) {
 
   async function handleLogin(e) {
     e.preventDefault();
+
+    if (!email.trim() || !password) {
+      return;
+    }
     const response = await fetch(
       "https://movie-journal-o7uq.onrender.com/login",
       {
@@ -43,6 +47,7 @@ function Login({ setToken, setUsername, onClose, onSignup }) {
               placeholder="Email"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
+              required
             />
           </label>
           <label>
@@ -51,6 +56,7 @@ function Login({ setToken, setUsername, onClose, onSignup }) {
               placeholder="Password"
               value={password}
               onChange={(e) => setPassword(e.target.value)}
+              required
             />
           </label>
           <button className="login-button" type="submit">
