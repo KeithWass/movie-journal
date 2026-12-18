@@ -51,6 +51,7 @@ function Signup({ onClose, setToken, setUsername, onSignupSuccess }) {
             placeholder="Username"
             value={signupUsername}
             onChange={(e) => setSignupUsername(e.target.value)}
+            required
           />
 
           <input
@@ -58,6 +59,7 @@ function Signup({ onClose, setToken, setUsername, onSignupSuccess }) {
             placeholder="Email"
             value={email}
             onChange={(e) => setEmail(e.target.value)}
+            required
           />
 
           <input
@@ -65,6 +67,7 @@ function Signup({ onClose, setToken, setUsername, onSignupSuccess }) {
             placeholder="Password"
             value={password}
             onChange={(e) => setPassword(e.target.value)}
+            required
           />
 
           <button className="signup-button" type="submit">
